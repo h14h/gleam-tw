@@ -1,0 +1,12 @@
+name = "tailwind"
+version = "0.1.0"
+description = "Typed Tailwind CSS class atoms for Gleam"
+licences = ["Apache-2.0"]
+repository = { type = "github", user = "h14h", repo = "gleam-tw" }
+links = [{ title = "Tailwind CSS", href = "https://tailwindcss.com" }]
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+
+[dev_dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"

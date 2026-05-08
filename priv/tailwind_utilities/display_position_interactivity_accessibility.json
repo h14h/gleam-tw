@@ -1,0 +1,322 @@
+{
+  "targets": [
+    {
+      "module": "tailwind/display",
+      "output": "src/tailwind/display.gleam",
+      "literals": [
+        "block",
+        "inline-block",
+        "inline",
+        "flex",
+        "inline-flex",
+        "grid",
+        "inline-grid",
+        "hidden",
+        "flow-root",
+        "contents",
+        "list-item",
+        "inline-table",
+        "table",
+        "table-caption",
+        "table-cell",
+        "table-column",
+        "table-column-group",
+        "table-footer-group",
+        "table-header-group",
+        "table-row-group",
+        "table-row"
+      ],
+      "groups": []
+    },
+    {
+      "module": "tailwind/position",
+      "output": "src/tailwind/position.gleam",
+      "literals": [
+        "static",
+        "fixed",
+        "absolute",
+        "relative",
+        "sticky"
+      ],
+      "groups": [
+        {
+          "prefix": "inset",
+          "tokens": {
+            "token_sets": [
+              "inset_position_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "negative_inset_position_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "inset-x",
+          "tokens": {
+            "token_sets": [
+              "inset_position_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "negative_inset_position_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "inset-y",
+          "tokens": {
+            "token_sets": [
+              "inset_position_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "negative_inset_position_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "start",
+          "tokens": {
+            "token_sets": [
+              "inset_position_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "negative_inset_position_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "end",
+          "tokens": {
+            "token_sets": [
+              "inset_position_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "negative_inset_position_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "top",
+          "tokens": {
+            "token_sets": [
+              "inset_position_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "negative_inset_position_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "right",
+          "tokens": {
+            "token_sets": [
+              "inset_position_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "negative_inset_position_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "bottom",
+          "tokens": {
+            "token_sets": [
+              "inset_position_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "negative_inset_position_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "left",
+          "tokens": {
+            "token_sets": [
+              "inset_position_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "negative_inset_position_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "z",
+          "tokens": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "auto"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "tailwind/interactivity",
+      "output": "src/tailwind/interactivity.gleam",
+      "literals": [
+        "pointer-events-none",
+        "pointer-events-auto",
+        "resize",
+        "resize-none",
+        "resize-x",
+        "resize-y",
+        "snap-none",
+        "snap-x",
+        "snap-y",
+        "snap-both",
+        "snap-mandatory",
+        "snap-proximity",
+        "snap-start",
+        "snap-end",
+        "snap-center",
+        "snap-align-none",
+        "snap-normal",
+        "snap-always"
+      ],
+      "groups": [
+        {
+          "prefix": "cursor",
+          "tokens": [
+            "auto",
+            "default",
+            "pointer",
+            "wait",
+            "text",
+            "move",
+            "help",
+            "not-allowed",
+            "none",
+            "context-menu",
+            "progress",
+            "cell",
+            "crosshair",
+            "vertical-text",
+            "alias",
+            "copy",
+            "no-drop",
+            "grab",
+            "grabbing",
+            "all-scroll",
+            "col-resize",
+            "row-resize",
+            "n-resize",
+            "e-resize",
+            "s-resize",
+            "w-resize",
+            "ne-resize",
+            "nw-resize",
+            "se-resize",
+            "sw-resize",
+            "ew-resize",
+            "ns-resize",
+            "nesw-resize",
+            "nwse-resize",
+            "zoom-in",
+            "zoom-out"
+          ]
+        },
+        {
+          "prefix": "select",
+          "tokens": [
+            "none",
+            "text",
+            "all",
+            "auto"
+          ]
+        },
+        {
+          "prefix": "touch",
+          "tokens": [
+            "auto",
+            "none",
+            "pan-x",
+            "pan-left",
+            "pan-right",
+            "pan-y",
+            "pan-up",
+            "pan-down",
+            "pinch-zoom",
+            "manipulation"
+          ]
+        },
+        {
+          "prefix": "scroll",
+          "tokens": [
+            "auto",
+            "smooth"
+          ]
+        },
+        {
+          "prefix": "overscroll",
+          "tokens": [
+            "auto",
+            "contain",
+            "none"
+          ]
+        },
+        {
+          "prefix": "overscroll-x",
+          "tokens": [
+            "auto",
+            "contain",
+            "none"
+          ]
+        },
+        {
+          "prefix": "overscroll-y",
+          "tokens": [
+            "auto",
+            "contain",
+            "none"
+          ]
+        },
+        {
+          "prefix": "will-change",
+          "tokens": [
+            "auto",
+            "scroll",
+            "contents",
+            "transform"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "tailwind/accessibility",
+      "output": "src/tailwind/accessibility.gleam",
+      "literals": [
+        "sr-only",
+        "not-sr-only"
+      ],
+      "groups": [
+        {
+          "prefix": "forced-color-adjust",
+          "tokens": [
+            "auto",
+            "none"
+          ]
+        }
+      ]
+    }
+  ]
+}

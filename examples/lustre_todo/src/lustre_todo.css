@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* The example app imports typed class atoms from the parent package and calls
+   them from local Gleam source. Tell Tailwind's scanner to include both. */
+@source "../../../src";
+@source ".";

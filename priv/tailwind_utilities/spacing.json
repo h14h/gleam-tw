@@ -1,0 +1,106 @@
+{
+  "module": "tailwind/spacing",
+  "output": "src/tailwind/spacing.gleam",
+  "scale": {
+    "token_sets": [
+      "spacing_scale"
+    ]
+  },
+  "groups": [
+    {
+      "prefix": "p",
+      "auto": false,
+      "negative": false
+    },
+    {
+      "prefix": "px",
+      "auto": false,
+      "negative": false
+    },
+    {
+      "prefix": "py",
+      "auto": false,
+      "negative": false
+    },
+    {
+      "prefix": "pt",
+      "auto": false,
+      "negative": false
+    },
+    {
+      "prefix": "pr",
+      "auto": false,
+      "negative": false
+    },
+    {
+      "prefix": "pb",
+      "auto": false,
+      "negative": false
+    },
+    {
+      "prefix": "pl",
+      "auto": false,
+      "negative": false
+    },
+    {
+      "prefix": "m",
+      "auto": true,
+      "negative": true
+    },
+    {
+      "prefix": "mx",
+      "auto": true,
+      "negative": true
+    },
+    {
+      "prefix": "my",
+      "auto": true,
+      "negative": true
+    },
+    {
+      "prefix": "mt",
+      "auto": true,
+      "negative": true
+    },
+    {
+      "prefix": "mr",
+      "auto": true,
+      "negative": true
+    },
+    {
+      "prefix": "mb",
+      "auto": true,
+      "negative": true
+    },
+    {
+      "prefix": "ml",
+      "auto": true,
+      "negative": true
+    },
+    {
+      "prefix": "space-x",
+      "auto": false,
+      "negative": true
+    },
+    {
+      "prefix": "space-y",
+      "auto": false,
+      "negative": true
+    },
+    {
+      "prefix": "gap",
+      "auto": false,
+      "negative": false
+    },
+    {
+      "prefix": "gap-x",
+      "auto": false,
+      "negative": false
+    },
+    {
+      "prefix": "gap-y",
+      "auto": false,
+      "negative": false
+    }
+  ]
+}

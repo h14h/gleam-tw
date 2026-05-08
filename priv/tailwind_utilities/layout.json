@@ -1,0 +1,247 @@
+{
+  "module": "tailwind/layout",
+  "output": "src/tailwind/layout.gleam",
+  "literals": [
+    "container",
+    "box-border",
+    "box-content",
+    "isolate",
+    "isolation-auto"
+  ],
+  "groups": [
+    {
+      "prefix": "overflow",
+      "tokens": [
+        "auto",
+        "hidden",
+        "visible",
+        "scroll"
+      ]
+    },
+    {
+      "prefix": "overflow-x",
+      "tokens": [
+        "auto",
+        "hidden",
+        "visible",
+        "scroll"
+      ]
+    },
+    {
+      "prefix": "overflow-y",
+      "tokens": [
+        "auto",
+        "hidden",
+        "visible",
+        "scroll"
+      ]
+    },
+    {
+      "prefix": "w",
+      "tokens": {
+        "token_sets": [
+          "spacing_scale",
+          "fraction_2",
+          "fraction_3",
+          "fraction_4",
+          "fraction_5",
+          "fraction_6",
+          "fraction_12"
+        ],
+        "tokens": [
+          "auto",
+          "full",
+          "screen",
+          "svw",
+          "lvw",
+          "dvw",
+          "min",
+          "max",
+          "fit"
+        ]
+      }
+    },
+    {
+      "prefix": "min-w",
+      "tokens": {
+        "token_sets": [
+          "spacing_scale"
+        ],
+        "tokens": [
+          "full",
+          "min",
+          "max",
+          "fit"
+        ]
+      }
+    },
+    {
+      "prefix": "max-w",
+      "tokens": {
+        "tokens": [
+          "0",
+          "none",
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl",
+          "3xl",
+          "4xl",
+          "5xl",
+          "6xl",
+          "7xl",
+          "full",
+          "min",
+          "max",
+          "fit",
+          "prose",
+          "screen-sm",
+          "screen-md",
+          "screen-lg",
+          "screen-xl",
+          "screen-2xl"
+        ],
+        "token_sets": [
+          "spacing_scale_without_0"
+        ]
+      }
+    },
+    {
+      "prefix": "h",
+      "tokens": {
+        "token_sets": [
+          "spacing_scale"
+        ],
+        "tokens": [
+          "auto",
+          "full",
+          "screen",
+          "svh",
+          "lvh",
+          "dvh",
+          "min",
+          "max",
+          "fit"
+        ]
+      }
+    },
+    {
+      "prefix": "min-h",
+      "tokens": {
+        "token_sets": [
+          "spacing_scale"
+        ],
+        "tokens": [
+          "full",
+          "screen",
+          "svh",
+          "lvh",
+          "dvh",
+          "min",
+          "max",
+          "fit"
+        ]
+      }
+    },
+    {
+      "prefix": "max-h",
+      "tokens": {
+        "token_sets": [
+          "spacing_scale"
+        ],
+        "tokens": [
+          "none",
+          "full",
+          "screen",
+          "svh",
+          "lvh",
+          "dvh",
+          "min",
+          "max",
+          "fit"
+        ]
+      }
+    },
+    {
+      "prefix": "float",
+      "tokens": [
+        "start",
+        "end",
+        "right",
+        "left",
+        "none"
+      ]
+    },
+    {
+      "prefix": "clear",
+      "tokens": [
+        "start",
+        "end",
+        "left",
+        "right",
+        "both",
+        "none"
+      ]
+    },
+    {
+      "prefix": "object",
+      "tokens": [
+        "contain",
+        "cover",
+        "fill",
+        "none",
+        "scale-down",
+        "bottom",
+        "center",
+        "left",
+        "left-bottom",
+        "left-top",
+        "right",
+        "right-bottom",
+        "right-top",
+        "top"
+      ]
+    },
+    {
+      "prefix": "aspect",
+      "tokens": [
+        "auto",
+        "square",
+        "video"
+      ]
+    },
+    {
+      "prefix": "columns",
+      "tokens": [
+        "auto",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "3xs",
+        "2xs",
+        "xs",
+        "sm",
+        "md",
+        "lg",
+        "xl",
+        "2xl",
+        "3xl",
+        "4xl",
+        "5xl",
+        "6xl",
+        "7xl"
+      ]
+    }
+  ]
+}

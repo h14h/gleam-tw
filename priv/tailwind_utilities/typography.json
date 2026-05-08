@@ -1,0 +1,101 @@
+{
+  "module": "tailwind/typography",
+  "output": "src/tailwind/typography.gleam",
+  "literals": [
+    "underline",
+    "no-underline",
+    "italic",
+    "not-italic",
+    "uppercase",
+    "lowercase",
+    "capitalize",
+    "normal-case",
+    "truncate",
+    "overline",
+    "line-through"
+  ],
+  "groups": [
+    {
+      "prefix": "text",
+      "tokens": [
+        "left",
+        "center",
+        "right",
+        "justify",
+        "start",
+        "end",
+        "xs",
+        "sm",
+        "base",
+        "lg",
+        "xl",
+        "2xl",
+        "3xl",
+        "4xl",
+        "5xl",
+        "6xl",
+        "7xl",
+        "8xl",
+        "9xl",
+        "ellipsis",
+        "clip"
+      ]
+    },
+    {
+      "prefix": "font",
+      "tokens": [
+        "sans",
+        "serif",
+        "mono",
+        "thin",
+        "extralight",
+        "light",
+        "normal",
+        "medium",
+        "semibold",
+        "bold",
+        "black"
+      ]
+    },
+    {
+      "prefix": "whitespace",
+      "tokens": [
+        "normal",
+        "nowrap",
+        "pre",
+        "pre-line",
+        "pre-wrap",
+        "break-spaces"
+      ]
+    },
+    {
+      "prefix": "break",
+      "tokens": ["normal", "words", "all", "keep"]
+    },
+    {
+      "prefix": "hyphens",
+      "tokens": ["none", "manual", "auto"]
+    },
+    {
+      "prefix": "align",
+      "tokens": [
+        "baseline",
+        "top",
+        "middle",
+        "bottom",
+        "text-top",
+        "text-bottom",
+        "sub",
+        "super"
+      ]
+    },
+    {
+      "prefix": "leading",
+      "tokens": ["none", "tight", "snug", "normal", "relaxed", "loose"]
+    },
+    {
+      "prefix": "tracking",
+      "tokens": ["tighter", "tight", "normal", "wide", "wider", "widest"]
+    }
+  ]
+}

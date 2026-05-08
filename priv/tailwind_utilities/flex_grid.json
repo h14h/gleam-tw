@@ -1,0 +1,50 @@
+{
+  "targets": [
+    {
+      "module": "tailwind/flex",
+      "output": "src/tailwind/flex.gleam",
+      "literals": [
+        "flex-row",
+        "flex-row-reverse",
+        "flex-col",
+        "flex-col-reverse",
+        "flex-wrap",
+        "flex-wrap-reverse",
+        "flex-nowrap",
+        "grow",
+        "grow-0",
+        "shrink",
+        "shrink-0"
+      ],
+      "groups": [
+        { "prefix": "items", "tokens": ["start", "end", "center", "baseline", "stretch"] },
+        { "prefix": "justify", "tokens": ["normal", "start", "end", "center", "between", "around", "evenly", "stretch"] },
+        { "prefix": "content", "tokens": ["normal", "center", "start", "end", "between", "around", "evenly", "baseline", "stretch"] },
+        { "prefix": "self", "tokens": ["auto", "start", "end", "center", "stretch", "baseline"] },
+        { "prefix": "place-content", "tokens": ["center", "start", "end", "between", "around", "evenly", "baseline", "stretch"] },
+        { "prefix": "place-items", "tokens": ["start", "end", "center", "baseline", "stretch"] },
+        { "prefix": "place-self", "tokens": ["auto", "start", "end", "center", "stretch"] },
+        { "prefix": "flex", "tokens": ["1", "auto", "initial", "none"] },
+        { "prefix": "order", "tokens": ["first", "last", "none", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], "negative_tokens": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"] }
+      ]
+    },
+    {
+      "module": "tailwind/grid",
+      "output": "src/tailwind/grid.gleam",
+      "literals": [],
+      "groups": [
+        { "prefix": "grid-cols", "tokens": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "none", "subgrid"] },
+        { "prefix": "col", "tokens": ["auto", "span-1", "span-2", "span-3", "span-4", "span-5", "span-6", "span-7", "span-8", "span-9", "span-10", "span-11", "span-12", "span-full"] },
+        { "prefix": "col-start", "tokens": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "auto"] },
+        { "prefix": "col-end", "tokens": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "auto"] },
+        { "prefix": "grid-rows", "tokens": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "none", "subgrid"] },
+        { "prefix": "row", "tokens": ["auto", "span-1", "span-2", "span-3", "span-4", "span-5", "span-6", "span-7", "span-8", "span-9", "span-10", "span-11", "span-12", "span-full"] },
+        { "prefix": "row-start", "tokens": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "auto"] },
+        { "prefix": "row-end", "tokens": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "auto"] },
+        { "prefix": "grid-flow", "tokens": ["row", "col", "dense", "row-dense", "col-dense"] },
+        { "prefix": "auto-cols", "tokens": ["auto", "min", "max", "fr"] },
+        { "prefix": "auto-rows", "tokens": ["auto", "min", "max", "fr"] }
+      ]
+    }
+  ]
+}

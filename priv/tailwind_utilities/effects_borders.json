@@ -1,0 +1,445 @@
+{
+  "targets": [
+    {
+      "name": "effect",
+      "output": "src/tailwind/effect.gleam",
+      "literals": [
+        "shadow",
+        "blur",
+        "backdrop-blur"
+      ],
+      "groups": [
+        {
+          "prefix": "shadow",
+          "tokens": [
+            "2xs",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "inner",
+            "none"
+          ]
+        },
+        {
+          "prefix": "opacity",
+          "tokens": [
+            "0",
+            "5",
+            "10",
+            "15",
+            "20",
+            "25",
+            "30",
+            "35",
+            "40",
+            "45",
+            "50",
+            "55",
+            "60",
+            "65",
+            "70",
+            "75",
+            "80",
+            "85",
+            "90",
+            "95",
+            "100"
+          ]
+        },
+        {
+          "prefix": "mix-blend",
+          "tokens": [
+            "normal",
+            "multiply",
+            "screen",
+            "overlay",
+            "darken",
+            "lighten",
+            "color-dodge",
+            "color-burn",
+            "hard-light",
+            "soft-light",
+            "difference",
+            "exclusion",
+            "hue",
+            "saturation",
+            "color",
+            "luminosity",
+            "plus-darker",
+            "plus-lighter"
+          ]
+        },
+        {
+          "prefix": "bg-blend",
+          "tokens": [
+            "normal",
+            "multiply",
+            "screen",
+            "overlay",
+            "darken",
+            "lighten",
+            "color-dodge",
+            "color-burn",
+            "hard-light",
+            "soft-light",
+            "difference",
+            "exclusion",
+            "hue",
+            "saturation",
+            "color",
+            "luminosity"
+          ]
+        },
+        {
+          "prefix": "blur",
+          "tokens": {
+            "token_sets": [
+              "blur_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "backdrop-blur",
+          "tokens": {
+            "token_sets": [
+              "blur_scale"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "border_non_color",
+      "output": "src/tailwind/border.gleam",
+      "literals": [
+        "border",
+        "border-x",
+        "border-y",
+        "border-s",
+        "border-e",
+        "border-t",
+        "border-r",
+        "border-b",
+        "border-l",
+        "border-solid",
+        "border-dashed",
+        "border-dotted",
+        "border-double",
+        "border-hidden",
+        "border-none",
+        "rounded"
+      ],
+      "groups": [
+        {
+          "prefix": "border",
+          "tokens": [
+            "0",
+            "2",
+            "4",
+            "8"
+          ]
+        },
+        {
+          "prefix": "border-x",
+          "tokens": [
+            "0",
+            "2",
+            "4",
+            "8"
+          ]
+        },
+        {
+          "prefix": "border-y",
+          "tokens": [
+            "0",
+            "2",
+            "4",
+            "8"
+          ]
+        },
+        {
+          "prefix": "border-s",
+          "tokens": [
+            "0",
+            "2",
+            "4",
+            "8"
+          ]
+        },
+        {
+          "prefix": "border-e",
+          "tokens": [
+            "0",
+            "2",
+            "4",
+            "8"
+          ]
+        },
+        {
+          "prefix": "border-t",
+          "tokens": [
+            "0",
+            "2",
+            "4",
+            "8"
+          ]
+        },
+        {
+          "prefix": "border-r",
+          "tokens": [
+            "0",
+            "2",
+            "4",
+            "8"
+          ]
+        },
+        {
+          "prefix": "border-b",
+          "tokens": [
+            "0",
+            "2",
+            "4",
+            "8"
+          ]
+        },
+        {
+          "prefix": "border-l",
+          "tokens": [
+            "0",
+            "2",
+            "4",
+            "8"
+          ]
+        },
+        {
+          "prefix": "rounded",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-s",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-e",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-t",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-r",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-b",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-l",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-ss",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-se",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-ee",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-es",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-tl",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-tr",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-br",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        },
+        {
+          "prefix": "rounded-bl",
+          "tokens": [
+            "none",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl",
+            "3xl",
+            "4xl",
+            "full"
+          ]
+        }
+      ]
+    }
+  ]
+}

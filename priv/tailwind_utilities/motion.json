@@ -1,0 +1,206 @@
+{
+  "targets": [
+    {
+      "module": "tailwind/transition",
+      "output": "src/tailwind/transition.gleam",
+      "literals": [
+        "transition",
+        "transition-all",
+        "transition-colors",
+        "transition-opacity",
+        "transition-shadow",
+        "transition-transform",
+        "transition-none",
+        "ease-linear",
+        "ease-in",
+        "ease-out",
+        "ease-in-out"
+      ],
+      "groups": [
+        {
+          "prefix": "duration",
+          "tokens": [
+            "75",
+            "100",
+            "150",
+            "200",
+            "300",
+            "500",
+            "700",
+            "1000"
+          ]
+        },
+        {
+          "prefix": "delay",
+          "tokens": [
+            "75",
+            "100",
+            "150",
+            "200",
+            "300",
+            "500",
+            "700",
+            "1000"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "tailwind/animation",
+      "output": "src/tailwind/animation.gleam",
+      "literals": [
+        "animate-none",
+        "animate-spin",
+        "animate-ping",
+        "animate-pulse",
+        "animate-bounce"
+      ],
+      "groups": []
+    },
+    {
+      "module": "tailwind/transform",
+      "output": "src/tailwind/transform.gleam",
+      "literals": [
+        "transform",
+        "transform-cpu",
+        "transform-gpu",
+        "transform-none"
+      ],
+      "groups": [
+        {
+          "prefix": "origin",
+          "tokens": [
+            "center",
+            "top",
+            "top-right",
+            "right",
+            "bottom-right",
+            "bottom",
+            "bottom-left",
+            "left",
+            "top-left"
+          ]
+        },
+        {
+          "prefix": "rotate",
+          "tokens": {
+            "token_sets": [
+              "rotate_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "rotate_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "scale",
+          "tokens": {
+            "token_sets": [
+              "scale_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "scale-x",
+          "tokens": {
+            "token_sets": [
+              "scale_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "scale-y",
+          "tokens": {
+            "token_sets": [
+              "scale_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "translate",
+          "tokens": {
+            "token_sets": [
+              "spacing_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "spacing_scale_without_0"
+            ]
+          }
+        },
+        {
+          "prefix": "translate-x",
+          "tokens": {
+            "token_sets": [
+              "spacing_scale",
+              "fraction_2"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "spacing_scale_without_0",
+              "fraction_2"
+            ]
+          }
+        },
+        {
+          "prefix": "translate-y",
+          "tokens": {
+            "token_sets": [
+              "spacing_scale",
+              "fraction_2"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "spacing_scale_without_0",
+              "fraction_2"
+            ]
+          }
+        },
+        {
+          "prefix": "skew",
+          "tokens": {
+            "token_sets": [
+              "skew_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "skew_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "skew-x",
+          "tokens": {
+            "token_sets": [
+              "skew_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "skew_scale"
+            ]
+          }
+        },
+        {
+          "prefix": "skew-y",
+          "tokens": {
+            "token_sets": [
+              "skew_scale"
+            ]
+          },
+          "negative_tokens": {
+            "token_sets": [
+              "skew_scale"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

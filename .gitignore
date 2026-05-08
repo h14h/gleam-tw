@@ -1,0 +1,10 @@
+*.beam
+*.ez
+__pycache__/
+*.pyc
+/build
+**/build
+**/dist
+**/.lustre
+erl_crash.dump
+plan.md

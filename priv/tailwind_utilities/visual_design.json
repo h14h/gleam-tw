@@ -1,0 +1,64 @@
+{
+  "targets": [
+    {
+      "name": "background_gradient",
+      "output": "src/tailwind/background.gleam",
+      "literals": [
+        "bg-linear-to-t",
+        "bg-linear-to-tr",
+        "bg-linear-to-r",
+        "bg-linear-to-br",
+        "bg-linear-to-b",
+        "bg-linear-to-bl",
+        "bg-linear-to-l",
+        "bg-linear-to-tl",
+        "bg-radial",
+        "bg-conic"
+      ],
+      "groups": [],
+      "color_prefixes": [
+        "from",
+        "via",
+        "to"
+      ]
+    },
+    {
+      "name": "ring",
+      "output": "src/tailwind/ring.gleam",
+      "literals": [
+        "ring",
+        "ring-inset"
+      ],
+      "groups": [
+        {
+          "prefix": "ring",
+          "tokens": {
+            "token_sets": [
+              "ring_width"
+            ]
+          }
+        },
+        {
+          "prefix": "ring-offset",
+          "tokens": {
+            "token_sets": [
+              "ring_offset_width"
+            ]
+          }
+        }
+      ],
+      "color_prefixes": [
+        "ring",
+        "ring-offset"
+      ]
+    },
+    {
+      "name": "content",
+      "output": "src/tailwind/content.gleam",
+      "literals": [
+        "content-none"
+      ],
+      "groups": []
+    }
+  ]
+}
